@@ -1,0 +1,128 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #eef2ff;
+  color: #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.App {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  max-width: 480px;
+  width: 100%;
+  text-align: center;
+}
+
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: #3b3b3b;
+}
+
+/* Input Section */
+.input-box {
+  margin-bottom: 1.5rem;
+}
+
+.gen {
+  display: flex;
+  gap: 0.7rem;
+  margin-bottom: 1rem;
+}
+
+.gen input {
+  flex: 1;
+  padding: 0.7rem 1rem;
+  border: 2px solid #d1d5db;
+  border-radius: 0.6rem;
+  outline: none;
+  font-size: 1rem;
+  background: #fff;
+  color:#222;
+  transition: 0.2s;
+}
+
+.gen input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 6px rgba(99, 102, 241, 0.3);
+}
+
+.button {
+  background: #4f46e5;
+  color: white;
+  padding: 0.7rem 1.2rem;
+  border: none;
+  border-radius: 0.6rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.button:hover {
+  background: #4338ca;
+}
+
+/* Extra Options */
+.extra {
+  text-align: left;
+  margin-top: 1rem;
+}
+
+.extra h5 {
+  margin: 0.6rem 0 0.3rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #444;
+}
+
+.extra input[type="color"] {
+  width: 60px;
+  height: 35px;
+  border: none;
+  cursor: pointer;
+  border-radius: 0.4rem;
+}
+
+.extra input[type="range"] {
+  width: 100%;
+  accent-color: #4f46e5;
+}
+
+/* Output Box */
+.output-box {
+  margin-top: 2rem;
+}
+
+.output-box img {
+  border: 6px solid #e5e7eb;
+  border-radius: 1rem;
+  margin-bottom: 1rem;
+  max-width: 100%;
+}
+
+.output-box button {
+  background: #10b981;
+  color: white;
+  padding: 0.7rem 1.4rem;
+  border: none;
+  border-radius: 0.6rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.output-box button:hover {
+  background: #059669;
+}
